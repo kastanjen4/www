@@ -70,9 +70,13 @@ export default function Maklarinfo() {
             3:or (87 m²): 7 617 – 7 795 kr/mån | 2:or (70 m²): 6 572 kr/mån
           </li>
           <li>
-            I avgiften ingår värme, vatten, förråd, bredband 100 Mbit, TV Bas
-            HD och fast telefonabonnemang hos Tele2 via gruppavtal med
-            föreningen.
+            I avgiften ingår värme, vatten och förråd. Bredband, TV och fast
+            telefoni levereras via föreningens gruppavtal och debiteras
+            utöver avgiften, på samma avi. I dag gäller Tele2 med bredband
+            100 Mbit/s (koax) och TV Bas HD till 207 kr/mån. Under hösten 2027
+            (preliminärt 1 oktober) går föreningen över till Telia med fiber
+            1000/1000 Mbit/s, TV-paketet Lagom och fri hemtelefoni för
+            239 kr/mån inkl. moms. Router och TV-box ingår.
           </li>
           <li>
             Extra förråd, lokaler och en MC-parkering finns att hyra billigt.
@@ -85,8 +89,8 @@ export default function Maklarinfo() {
             Föreningen äger tomten (friköp från Malmö kommun 2021).
           </li>
           <li>
-            Avgiftsjustering genomfördes i maj 2025 samt en större höjning 1 januari 2026 för att
-            stärka ekonomin inför kommande underhåll och investeringar. Framöver förväntas normala justeringar mot index & inflation. 
+            Avgiftsjustering genomfördes 1 januari 2026 för att stärka ekonomin inför framtida underhåll och investeringar.
+            Framöver förväntas normala justeringar mot index & inflation.
           </li>
           <li>
             Styrelsen arbetar aktivt med en långsiktig ekonomisk plan baserad
@@ -156,7 +160,7 @@ export default function Maklarinfo() {
           </li>
           <li>
             Stadgar finns att ladda ner som{" "}
-            <a href="/2025Stadgar-BRF-Kastanjen4-Signerat.pdf" rel="noopener noreferrer">
+            <a href="/2026Stadgar-BRF-Kastanjen4-Signerat.pdf" rel="noopener noreferrer">
               PDF här
             </a>
           </li>
